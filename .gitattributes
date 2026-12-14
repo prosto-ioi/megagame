@@ -1,0 +1,4 @@
+# Files larger than 100 MB (GitHub limit) go through Git LFS
+Content/Lava_Material/Textures/T_Lava_01/T_Lava_01_normal.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Fab/Wall_section_1M/wall_section_1m/Textures/wall_section_1m_texture_0.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Fab/GymEAP/Levels/L_GYM_BuiltData.uasset filter=lfs diff=lfs merge=lfs -text
